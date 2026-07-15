@@ -208,15 +208,14 @@ This customer segmentation model helps businesses:
 ```
 Customer-Behavior-KMeans-Clustering
 │
-├── 📄 Customer Shopping Data.xlsx
+├── 📄 Customers Dataset.xlsx
 ├── 📓 Customer Behaviour Using K-Means Clustering.ipynb
 ├── 📄 README.md
 │
 ├── images
-│   ├── elbow_method.png
-│   ├── customer_segments.png
-│   └── cluster_summary.png
-│
-└── requirements.txt
+    ├── Elbow Method.png
+    ├── Customer Segments Chart. png
+    └── Cluster Summary Table.png
+
 ```
 

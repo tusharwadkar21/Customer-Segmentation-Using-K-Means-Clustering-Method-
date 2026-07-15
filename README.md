@@ -143,7 +143,7 @@ These features were standardized before training the K-Means model.
 *Determines the optimal number of clusters using the Within-Cluster Sum of Squares (WCSS).*
 
 <p align="center">
-  <img src="images/elbow_method.png" width="700">
+  <img src="Elbow Method.png" width="700">
 </p>
 
 ---
@@ -153,7 +153,7 @@ These features were standardized before training the K-Means model.
 *Visualization showing the distribution of customers across different clusters.*
 
 <p align="center">
-  <img src="images/customer_segments.png" width="700">
+  <img src="Customer Segments Chart.png" width="700">
 </p>
 
 ---
@@ -163,7 +163,7 @@ These features were standardized before training the K-Means model.
 *Summary statistics of each customer cluster including average age, spending, quantity purchased, and dominant characteristics.*
 
 <p align="center">
-  <img src="images/cluster_summary.png" width="900">
+  <img src="Cluster Summary Table.png" width="900">
 </p>
 
 ---

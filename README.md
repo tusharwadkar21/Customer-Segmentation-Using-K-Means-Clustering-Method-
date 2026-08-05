@@ -1,30 +1,10 @@
-# 🛍️ Customer Behavior Analysis Using K-Means Clustering
+#  Customer Behavior Analysis Using K-Means Clustering
 
-## 📌 Project Overview
+##  Project Overview
 
 This project demonstrates the application of **Machine Learning (Unsupervised Learning)** to segment retail customers based on their purchasing behavior. By applying the **K-Means Clustering** algorithm, customers are grouped into meaningful segments using demographic and transactional features, enabling businesses to understand customer profiles and develop targeted marketing strategies.
 
-The project covers the complete data analytics workflow, including **data preprocessing, exploratory data analysis (EDA), feature scaling, clustering, visualization, and business insight generation**.
-
 ---
-
-## 🎯 Project Objectives
-
-- Analyze customer purchasing behavior using retail transaction data.
-- Perform comprehensive **Exploratory Data Analysis (EDA)**.
-- Clean and preprocess data for machine learning.
-- Apply **K-Means Clustering**, an **Unsupervised Machine Learning** algorithm.
-- Identify customer segments based on purchasing characteristics.
-- Generate actionable business insights for personalized marketing.
-
----
-
-## 📂 Dataset Information
-
-- **Dataset Name:** Customer Shopping Dataset
-- **Total Records:** 50,000
-- **Total Features:** 10
-- **Dataset Type:** Retail Customer Transactions
 
 ### Dataset Features
 
@@ -43,7 +23,7 @@ The project covers the complete data analytics workflow, including **data prepro
 
 ---
 
-# 🛠️ Technologies Used
+#  Technologies Used
 
 - Python
 - Pandas
@@ -55,7 +35,7 @@ The project covers the complete data analytics workflow, including **data prepro
 
 ---
 
-# 📚 Machine Learning Concepts
+#  Machine Learning Concepts
 
 ### 🔹 Unsupervised Learning
 
@@ -71,62 +51,7 @@ Numerical features were standardized using **StandardScaler** to ensure each fea
 
 ---
 
-# 📊 Exploratory Data Analysis (EDA)
-
-The following analyses were performed:
-
-- Dataset Overview
-- Missing Value Analysis
-- Duplicate Record Check
-- Statistical Summary
-- Age Distribution
-- Gender Distribution
-- Product Category Analysis
-- Payment Method Analysis
-- Shopping Mall Analysis
-- Price Distribution
-- Quantity Distribution
-
----
-
-# ⚙️ Machine Learning Workflow
-
-```
-Raw Dataset
-      │
-      ▼
-Data Cleaning (Excel Power Query)
-      │
-      ▼
-Exploratory Data Analysis (EDA)
-      │
-      ▼
-Feature Selection
-      │
-      ▼
-Feature Scaling (StandardScaler)
-      │
-      ▼
-Elbow Method
-      │
-      ▼
-K-Means Clustering
-      │
-      ▼
-Customer Segmentation
-      │
-      ▼
-Cluster Interpretation
-      │
-      ▼
-Business Recommendations
-```
-
----
-
 # 📈 Features Used for Clustering
-
-The following numerical features were selected:
 
 - Age
 - Quantity
@@ -136,7 +61,7 @@ These features were standardized before training the K-Means model.
 
 ---
 
-# 📷 Project Visualizations
+#  Project Visualizations
 
 ## 🔹 Elbow Method
 
@@ -168,7 +93,7 @@ These features were standardized before training the K-Means model.
 
 ---
 
-# 👥 Customer Segments
+#  Customer Segments
 
 | Cluster | Customer Segment | Characteristics |
 |----------|------------------|-----------------|
@@ -180,7 +105,7 @@ These features were standardized before training the K-Means model.
 
 ---
 
-# 📊 Business Insights
+# Business Insights
 
 - Premium Shoppers contribute the highest revenue and are suitable for VIP programs and premium product recommendations.
 - Young Budget Customers are price-sensitive and respond well to promotional offers and discounts.
@@ -190,7 +115,7 @@ These features were standardized before training the K-Means model.
 
 ---
 
-# 💼 Business Impact
+#  Business Impact
 
 This customer segmentation model helps businesses:
 
@@ -202,20 +127,3 @@ This customer segmentation model helps businesses:
 - Identify high-value customer groups
 
 ---
-
-# 📁 Project Structure
-
-```
-Customer-Behavior-KMeans-Clustering
-│
-├── 📄 Customers Dataset.xlsx
-├── 📓 Customer Behaviour Using K-Means Clustering.ipynb
-├── 📄 README.md
-│
-├── images
-    ├── Elbow Method.png
-    ├── Customer Segments Chart. png
-    └── Cluster Summary Table.png
-
-```
-
